@@ -17,4 +17,7 @@ Repository to kick start your journey with GitHub Actions
 
 In conclusion, Jenkins is better suited for complex and large-scale automation tasks, while GitHub Actions is a more cost-effective and user-friendly solution for simple to moderate automation needs.
 
-
+### What to do
+ If this is your first time working on CI/CD pipelines using Github actions, then we you are like me, I am exploring writing pipelines using GitHUb Actions and I am working on this example by iam-veeramalla/ GitHub-Actions-Zero-to-Hero
+ 
+ This is the link to his repo: https://github.com/iam-veeramalla/GitHub-Actions-Zero-to-Hero/tree/main
